@@ -1,146 +1,146 @@
 {
-  "updated_at": "2026-11-29T05:30:42.066905",
+  "updated_at": "2026-11-30T06:02:26.043307",
   "count": 20,
   "movies": [
+    {
+      "title": "彼女にあったら、よろしくと",
+      "url": "https://eiga.com/movie/106650/",
+      "release_date": "12月4日",
+      "thumbnail": "https://media.eiga.com/images/movie/106650/photo/6485b1a903a934fe/320.jpg",
+      "scraped_at": "2026-11-30T06:02:25.981616"
+    },
     {
       "title": "ロンガの海",
       "url": "https://eiga.com/movie/106333/",
       "release_date": "11月28日",
       "thumbnail": "https://media.eiga.com/images/movie/106333/photo/f609b6e4c77aace0/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997177"
+      "scraped_at": "2026-11-30T06:02:25.981717"
     },
     {
       "title": "戦場のボヘミアン カメラマン 石川文洋",
       "url": "https://eiga.com/movie/106102/",
       "release_date": "11月28日",
       "thumbnail": "https://media.eiga.com/images/movie/106102/photo/c3c3943a1eeb9887/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997255"
+      "scraped_at": "2026-11-30T06:02:25.981811"
     },
     {
       "title": "スリープ・ノー・モア 不眠工場",
       "url": "https://eiga.com/movie/107064/",
       "release_date": "11月28日",
       "thumbnail": "https://media.eiga.com/images/movie/107064/photo/c6958d156ea7796d/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997304"
+      "scraped_at": "2026-11-30T06:02:25.981896"
     },
     {
       "title": "いかさま隆二と裏切り純子",
       "url": "https://eiga.com/movie/107109/",
       "release_date": "11月28日",
       "thumbnail": "https://media.eiga.com/images/movie/107109/photo/bbc17dc093cdd12e/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997349"
+      "scraped_at": "2026-11-30T06:02:25.981972"
     },
     {
       "title": "インサイド・ガザ 封鎖の内側から",
       "url": "https://eiga.com/movie/106819/",
       "release_date": "11月28日",
       "thumbnail": "https://media.eiga.com/images/movie/106819/photo/46d1720299692be6/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997398"
+      "scraped_at": "2026-11-30T06:02:25.982041"
     },
     {
       "title": "君の話",
       "url": "https://eiga.com/movie/106579/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/106579/photo/e0f1ce9f6b8bfc94/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997440"
+      "scraped_at": "2026-11-30T06:02:25.982107"
     },
     {
       "title": "このごにおよんで愛など",
       "url": "https://eiga.com/movie/105938/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/105938/photo/2766e4f9a71d87a5/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997480"
+      "scraped_at": "2026-11-30T06:02:25.982177"
     },
     {
       "title": "ワンダンス",
       "url": "https://eiga.com/movie/106383/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/106383/photo/e2435208939cf186/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997524"
+      "scraped_at": "2026-11-30T06:02:25.982242"
     },
     {
       "title": "ハウスメイド",
       "url": "https://eiga.com/movie/105283/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/105283/photo/ebeb23d1a3e8f7f3/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997563"
+      "scraped_at": "2026-11-30T06:02:25.982306"
     },
     {
       "title": "プラクティカル・マジック 魔女たちの秘密",
       "url": "https://eiga.com/movie/106069/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/106069/photo/4f6aa9aec34415cf/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997600"
+      "scraped_at": "2026-11-30T06:02:25.982372"
     },
     {
       "title": "タコピーの原罪 ありがとう、また明日",
       "url": "https://eiga.com/movie/106246/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/106246/photo/2b248253fdd52dc8/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997636"
+      "scraped_at": "2026-11-30T06:02:25.982437"
     },
     {
       "title": "HEEL ヒール",
       "url": "https://eiga.com/movie/106884/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/106884/photo/c25dba7a951df542/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997672"
+      "scraped_at": "2026-11-30T06:02:25.982500"
     },
     {
       "title": "恋傷",
       "url": "https://eiga.com/movie/106726/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/106726/photo/ab8d747a0df3493c/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997708"
+      "scraped_at": "2026-11-30T06:02:25.982560"
     },
     {
       "title": "トランスフォーマー ザ・ムービー",
       "url": "https://eiga.com/movie/21389/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/noimg/320.png",
-      "scraped_at": "2026-11-29T05:30:41.997743"
+      "scraped_at": "2026-11-30T06:02:25.982620"
     },
     {
       "title": "またまたあぶない刑事",
       "url": "https://eiga.com/movie/34601/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/34601/photo/dbdfc4b51394a99e/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997779"
+      "scraped_at": "2026-11-30T06:02:25.982681"
     },
     {
       "title": "つりこまち",
       "url": "https://eiga.com/movie/106208/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/106208/photo/76bd8a89312694be/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997815"
+      "scraped_at": "2026-11-30T06:02:25.982741"
     },
     {
       "title": "三代目 J SOUL BROTHERS 15TH ANNIVERSARY STADIUM LIVE \"JSB FOREVER ONE\" THE MOVIE",
       "url": "https://eiga.com/movie/107025/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/107025/photo/0151250969094a17/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997850"
+      "scraped_at": "2026-11-30T06:02:25.982823"
     },
     {
       "title": "会いたくて会えなくて、会えなくなって、会いたい。",
       "url": "https://eiga.com/movie/106835/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/106835/photo/99edd0012f302a8a/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997885"
+      "scraped_at": "2026-11-30T06:02:25.982895"
     },
     {
       "title": "月はどっちに出ている",
       "url": "https://eiga.com/movie/37882/",
       "release_date": "11月27日",
       "thumbnail": "https://media.eiga.com/images/movie/37882/photo/be630f9235b930a5/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997920"
-    },
-    {
-      "title": "ブルース・リーと101匹ドラゴン大行進！ THE MOVIE",
-      "url": "https://eiga.com/movie/106523/",
-      "release_date": "11月27日",
-      "thumbnail": "https://media.eiga.com/images/movie/106523/photo/791810f87d1798b2/320.jpg",
-      "scraped_at": "2026-11-29T05:30:41.997966"
+      "scraped_at": "2026-11-30T06:02:25.982965"
     }
   ]
 }
