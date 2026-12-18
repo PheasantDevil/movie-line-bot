@@ -1,146 +1,97 @@
 {
-  "updated_at": "2026-12-17T04:35:44.908975",
-  "count": 20,
+  "updated_at": "2026-12-18T03:52:15.300348",
+  "count": 13,
   "movies": [
     {
       "title": "アベンジャーズ ドゥームズデイ",
       "url": "https://eiga.com/movie/97593/",
       "release_date": "12月18日",
-      "thumbnail": "https://media.eiga.com/images/movie/97593/photo/23c01029bee086e4/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880025"
+      "thumbnail": "https://media.eiga.com/images/movie/97593/photo/69263062be3d939f/320.jpg",
+      "scraped_at": "2026-12-18T03:52:14.847207"
+    },
+    {
+      "title": "人生を変えたコント",
+      "url": "https://eiga.com/movie/106264/",
+      "release_date": "12月18日",
+      "thumbnail": "https://media.eiga.com/images/movie/106264/photo/a3d79719133baa78/320.jpg",
+      "scraped_at": "2026-12-18T03:52:14.847267"
+    },
+    {
+      "title": "デューン 砂の惑星 PART3",
+      "url": "https://eiga.com/movie/105854/",
+      "release_date": "12月18日",
+      "thumbnail": "https://media.eiga.com/images/movie/105854/photo/9d89b40a63ae90d5/320.jpg",
+      "scraped_at": "2026-12-18T03:52:14.847305"
+    },
+    {
+      "title": "シークレット・エージェント",
+      "url": "https://eiga.com/movie/103733/",
+      "release_date": "12月18日",
+      "thumbnail": "https://media.eiga.com/images/movie/103733/photo/1b7ba777b8ec3f6c/320.jpg",
+      "scraped_at": "2026-12-18T03:52:14.847339"
+    },
+    {
+      "title": "トンネル 暗闇の中の太陽",
+      "url": "https://eiga.com/movie/104778/",
+      "release_date": "12月18日",
+      "thumbnail": "https://media.eiga.com/images/movie/104778/photo/9311524f995464ed/320.jpg",
+      "scraped_at": "2026-12-18T03:52:14.847375"
+    },
+    {
+      "title": "HAWKS THE MOVIE 2026",
+      "url": "https://eiga.com/movie/106833/",
+      "release_date": "12月18日",
+      "thumbnail": "https://media.eiga.com/images/movie/106833/photo/ead51e44f7afc383/320.jpg",
+      "scraped_at": "2026-12-18T03:52:14.847406"
+    },
+    {
+      "title": "阪神タイガース THE OFFICIAL MOVIE 2026 熱覇の記憶",
+      "url": "https://eiga.com/movie/107373/",
+      "release_date": "12月18日",
+      "thumbnail": "https://media.eiga.com/images/movie/107373/photo/fe577219d9a97be3/320.jpg",
+      "scraped_at": "2026-12-18T03:52:14.847437"
+    },
+    {
+      "title": "ラスト・ソング・フォー・ユー 邂逅の浜辺",
+      "url": "https://eiga.com/movie/104889/",
+      "release_date": "12月18日",
+      "thumbnail": "https://media.eiga.com/images/movie/104889/photo/ed21136e22f5f563/320.jpg",
+      "scraped_at": "2026-12-18T03:52:14.847472"
+    },
+    {
+      "title": "フェイスレス",
+      "url": "https://eiga.com/movie/48629/",
+      "release_date": "12月18日",
+      "thumbnail": "https://media.eiga.com/images/movie/48629/photo/c4cf675b578d0424/320.jpg",
+      "scraped_at": "2026-12-18T03:52:14.847502"
+    },
+    {
+      "title": "合唱",
+      "url": "https://eiga.com/movie/86382/",
+      "release_date": "12月18日",
+      "thumbnail": "https://media.eiga.com/images/movie/86382/photo/f47f40b214e12743/320.jpg",
+      "scraped_at": "2026-12-18T03:52:14.847531"
+    },
+    {
+      "title": "イン・ユア・ブラッド《簠簋内伝》",
+      "url": "https://eiga.com/movie/107581/",
+      "release_date": "12月18日",
+      "thumbnail": "https://media.eiga.com/images/movie/noimg/320.png",
+      "scraped_at": "2026-12-18T03:52:14.847558"
     },
     {
       "title": "キセキの第九",
       "url": "https://eiga.com/movie/106814/",
       "release_date": "12月12日",
       "thumbnail": "https://media.eiga.com/images/movie/106814/photo/76d9668a814541ca/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880096"
+      "scraped_at": "2026-12-18T03:52:14.847584"
     },
     {
       "title": "走馬灯",
       "url": "https://eiga.com/movie/106822/",
       "release_date": "12月12日",
       "thumbnail": "https://media.eiga.com/images/movie/106822/photo/955f9a42117171af/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880143"
-    },
-    {
-      "title": "知らない顔 隅田川にて",
-      "url": "https://eiga.com/movie/107462/",
-      "release_date": "12月12日",
-      "thumbnail": "https://media.eiga.com/images/movie/107462/photo/f2455182730909f9/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880188"
-    },
-    {
-      "title": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-      "url": "https://eiga.com/movie/104923/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/104923/photo/c321f0748a0f4092/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880236"
-    },
-    {
-      "title": "薔薇の鎖",
-      "url": "https://eiga.com/movie/106459/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/106459/photo/2f86e8de1b129cb9/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880278"
-    },
-    {
-      "title": "NORMAL ノーマル",
-      "url": "https://eiga.com/movie/106060/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/106060/photo/c83f49f76cd4f02f/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880318"
-    },
-    {
-      "title": "風林火山",
-      "url": "https://eiga.com/movie/104772/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/104772/photo/762d3ce83b54ef8a/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880362"
-    },
-    {
-      "title": "羊の皮を着たケモノ",
-      "url": "https://eiga.com/movie/107006/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/107006/photo/f7f02682883d8b5b/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880402"
-    },
-    {
-      "title": "ミラ・ジョヴォヴィッチ in プロテクター",
-      "url": "https://eiga.com/movie/107110/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/107110/photo/5b313ba83efd1ef1/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880444"
-    },
-    {
-      "title": "ジュインはリンゴが嫌い",
-      "url": "https://eiga.com/movie/104895/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/104895/photo/cab1fa4dd7041fa6/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880482"
-    },
-    {
-      "title": "恋する地球人 劇場特別版",
-      "url": "https://eiga.com/movie/106525/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/106525/photo/88c46dfe5e608d07/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880520"
-    },
-    {
-      "title": "レニン 復讐の血戦",
-      "url": "https://eiga.com/movie/106901/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/106901/photo/8fe3643467d736cc/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880556"
-    },
-    {
-      "title": "劇場版 ブルーインパルスの空へ",
-      "url": "https://eiga.com/movie/105347/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/105347/photo/61f53f96edea4954/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880610"
-    },
-    {
-      "title": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
-      "url": "https://eiga.com/movie/106593/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/106593/photo/4006ecfe5df357fd/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880684"
-    },
-    {
-      "title": "もっともあぶない刑事",
-      "url": "https://eiga.com/movie/34602/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/34602/photo/c7f166b75c3fe283/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880725"
-    },
-    {
-      "title": "生存放棄 クワイエット・ライフ",
-      "url": "https://eiga.com/movie/107284/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/107284/photo/8e20434a357c8f6b/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880765"
-    },
-    {
-      "title": "ENROUTE エンルート",
-      "url": "https://eiga.com/movie/106662/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/106662/photo/d17213a773d9ec8a/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880807"
-    },
-    {
-      "title": "ポエトリーエンジェル",
-      "url": "https://eiga.com/movie/85381/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/85381/photo/8520f88f70606e39/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880846"
-    },
-    {
-      "title": "METライブビューイング2026-27 ヴェルディ《マクベス》",
-      "url": "https://eiga.com/movie/106338/",
-      "release_date": "12月11日",
-      "thumbnail": "https://media.eiga.com/images/movie/106338/photo/f19503f83ccea191/320.jpg",
-      "scraped_at": "2026-12-17T04:35:44.880884"
+      "scraped_at": "2026-12-18T03:52:14.847610"
     }
   ]
 }
