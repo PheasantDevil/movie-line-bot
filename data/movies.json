@@ -1,97 +1,83 @@
 {
-  "updated_at": "2026-12-19T03:47:50.118856",
-  "count": 13,
+  "updated_at": "2026-12-20T03:35:19.996083",
+  "count": 11,
   "movies": [
-    {
-      "title": "一八九五",
-      "url": "https://eiga.com/movie/107202/",
-      "release_date": "12月19日",
-      "thumbnail": "https://media.eiga.com/images/movie/107202/photo/e26fe963f3a49ad1/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.360797"
-    },
-    {
-      "title": "倫敦から来た男",
-      "url": "https://eiga.com/movie/54361/",
-      "release_date": "12月19日",
-      "thumbnail": "https://media.eiga.com/images/movie/54361/photo/0a41e66ab094d6da/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.360860"
-    },
     {
       "title": "アベンジャーズ ドゥームズデイ",
       "url": "https://eiga.com/movie/97593/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/97593/photo/69263062be3d939f/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.360900"
+      "scraped_at": "2026-12-20T03:35:19.785618"
     },
     {
       "title": "人生を変えたコント",
       "url": "https://eiga.com/movie/106264/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/106264/photo/a3d79719133baa78/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.360937"
+      "scraped_at": "2026-12-20T03:35:19.785696"
     },
     {
       "title": "デューン 砂の惑星 PART3",
       "url": "https://eiga.com/movie/105854/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/105854/photo/9d89b40a63ae90d5/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.360976"
+      "scraped_at": "2026-12-20T03:35:19.785745"
     },
     {
       "title": "シークレット・エージェント",
       "url": "https://eiga.com/movie/103733/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/103733/photo/1b7ba777b8ec3f6c/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.361011"
+      "scraped_at": "2026-12-20T03:35:19.785792"
     },
     {
       "title": "トンネル 暗闇の中の太陽",
       "url": "https://eiga.com/movie/104778/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/104778/photo/9311524f995464ed/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.361057"
+      "scraped_at": "2026-12-20T03:35:19.785838"
     },
     {
       "title": "HAWKS THE MOVIE 2026",
       "url": "https://eiga.com/movie/106833/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/106833/photo/ead51e44f7afc383/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.361094"
+      "scraped_at": "2026-12-20T03:35:19.785881"
     },
     {
       "title": "阪神タイガース THE OFFICIAL MOVIE 2026 熱覇の記憶",
       "url": "https://eiga.com/movie/107373/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/107373/photo/fe577219d9a97be3/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.361127"
+      "scraped_at": "2026-12-20T03:35:19.785921"
     },
     {
       "title": "ラスト・ソング・フォー・ユー 邂逅の浜辺",
       "url": "https://eiga.com/movie/104889/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/104889/photo/ed21136e22f5f563/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.361158"
+      "scraped_at": "2026-12-20T03:35:19.785968"
     },
     {
       "title": "フェイスレス",
       "url": "https://eiga.com/movie/48629/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/48629/photo/c4cf675b578d0424/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.361188"
+      "scraped_at": "2026-12-20T03:35:19.786008"
     },
     {
       "title": "合唱",
       "url": "https://eiga.com/movie/86382/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/86382/photo/f47f40b214e12743/320.jpg",
-      "scraped_at": "2026-12-19T03:47:49.361221"
+      "scraped_at": "2026-12-20T03:35:19.786047"
     },
     {
       "title": "イン・ユア・ブラッド《簠簋内伝》",
       "url": "https://eiga.com/movie/107581/",
       "release_date": "12月18日",
       "thumbnail": "https://media.eiga.com/images/movie/noimg/320.png",
-      "scraped_at": "2026-12-19T03:47:49.361251"
+      "scraped_at": "2026-12-20T03:35:19.786083"
     }
   ]
 }
