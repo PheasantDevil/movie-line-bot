@@ -1,125 +1,111 @@
 {
-  "updated_at": "2026-12-25T04:33:52.708094",
-  "count": 17,
+  "updated_at": "2026-12-26T04:31:02.264118",
+  "count": 15,
   "movies": [
     {
       "title": "SUKIYAKI 上を向いて歩こう",
       "url": "https://eiga.com/movie/103488/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/103488/photo/34ae5af0038d13e1/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.649704"
+      "scraped_at": "2026-12-26T04:31:01.787486"
     },
     {
       "title": "BYE BYE LOVE 探偵はBARにいる",
       "url": "https://eiga.com/movie/105889/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/105889/photo/6f5905e7678ce48b/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.649821"
+      "scraped_at": "2026-12-26T04:31:01.787584"
     },
     {
       "title": "ジュマンジ オープンワールド",
       "url": "https://eiga.com/movie/106626/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/106626/photo/c6c5b33d3213b3dc/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.649904"
+      "scraped_at": "2026-12-26T04:31:01.787646"
     },
     {
       "title": "妖怪、化物をひろう",
       "url": "https://eiga.com/movie/106826/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/106826/photo/a47cfcd756bd8aff/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.649980"
+      "scraped_at": "2026-12-26T04:31:01.787706"
     },
     {
       "title": "巨頭オ",
       "url": "https://eiga.com/movie/106741/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/106741/photo/abcb10c4aab27b34/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650054"
+      "scraped_at": "2026-12-26T04:31:01.787767"
     },
     {
       "title": "キミノオト",
       "url": "https://eiga.com/movie/106783/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/106783/photo/1c09ed0f7a2f3b58/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650123"
+      "scraped_at": "2026-12-26T04:31:01.787840"
     },
     {
       "title": "きみに贈る最強のうた",
       "url": "https://eiga.com/movie/105868/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/105868/photo/c7d334921b2f7b0d/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650188"
+      "scraped_at": "2026-12-26T04:31:01.787896"
     },
     {
       "title": "OMAHA オマハ",
       "url": "https://eiga.com/movie/107011/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/107011/photo/b040a2beea1825c5/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650257"
+      "scraped_at": "2026-12-26T04:31:01.787959"
     },
     {
       "title": "Y2K",
       "url": "https://eiga.com/movie/103055/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/103055/photo/6f540feafb378110/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650323"
-    },
-    {
-      "title": "中島みゆき 夜会VOL.18 「橋の下のアルカディア」劇場版",
-      "url": "https://eiga.com/movie/83451/",
-      "release_date": "12月25日",
-      "thumbnail": "https://media.eiga.com/images/movie/83451/photo/1c4ae795a252e2c6/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650386"
-    },
-    {
-      "title": "グラッツィア 大統領最後の散歩",
-      "url": "https://eiga.com/movie/104414/",
-      "release_date": "12月25日",
-      "thumbnail": "https://media.eiga.com/images/movie/104414/photo/51faaed57bd8cc97/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650448"
+      "scraped_at": "2026-12-26T04:31:01.788012"
     },
     {
       "title": "文豪ストレイドッグス DEAD APPLE",
       "url": "https://eiga.com/movie/86565/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/86565/photo/f60bf3ed8a12fa1e/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650511"
+      "scraped_at": "2026-12-26T04:31:01.788064"
+    },
+    {
+      "title": "グラッツィア 大統領最後の散歩",
+      "url": "https://eiga.com/movie/104414/",
+      "release_date": "12月25日",
+      "thumbnail": "https://media.eiga.com/images/movie/104414/photo/51faaed57bd8cc97/320.jpg",
+      "scraped_at": "2026-12-26T04:31:01.788116"
     },
     {
       "title": "キャット・イン・ザ・ハット",
       "url": "https://eiga.com/movie/104212/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/104212/photo/467b354fa351c398/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650595"
+      "scraped_at": "2026-12-26T04:31:01.788166"
+    },
+    {
+      "title": "中島みゆき 夜会VOL.20「リトル・トーキョー」劇場版",
+      "url": "https://eiga.com/movie/92665/",
+      "release_date": "12月25日",
+      "thumbnail": "https://media.eiga.com/images/movie/92665/photo/90d01d09c0c02530/320.jpg",
+      "scraped_at": "2026-12-26T04:31:01.788215"
     },
     {
       "title": "ドンデコルテ THE MOVIE「人間、銀次。」ディレクターズ・カット版",
       "url": "https://eiga.com/movie/107434/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/107434/photo/261d6d0be975902d/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650658"
+      "scraped_at": "2026-12-26T04:31:01.788265"
     },
     {
       "title": "MARINES DOCUMENTARY 2026 PLAY MUST GO ON",
       "url": "https://eiga.com/movie/107207/",
       "release_date": "12月25日",
       "thumbnail": "https://media.eiga.com/images/movie/107207/photo/a55e2ba128acb2a2/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650722"
-    },
-    {
-      "title": "倫敦から来た男",
-      "url": "https://eiga.com/movie/54361/",
-      "release_date": "12月19日",
-      "thumbnail": "https://media.eiga.com/images/movie/54361/photo/0a41e66ab094d6da/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650785"
-    },
-    {
-      "title": "一八九五",
-      "url": "https://eiga.com/movie/107202/",
-      "release_date": "12月19日",
-      "thumbnail": "https://media.eiga.com/images/movie/107202/photo/e26fe963f3a49ad1/320.jpg",
-      "scraped_at": "2026-12-25T04:33:52.650848"
+      "scraped_at": "2026-12-26T04:31:01.788315"
     }
   ]
 }
